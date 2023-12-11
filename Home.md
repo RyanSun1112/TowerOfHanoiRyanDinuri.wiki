@@ -1,0 +1,4 @@
+Welcome to the TowerOfHanoiRyanDinuri wiki!
+Creating a game that mimics the classic game of Tower of Hanoi. It is to challenge people to take this classic puzzle game. This game will allow people to have fun, wherever they are, in their car, their school, in the shopping center. When people have more fun, there is more happiness, and therefore, a better world. Making the tower of Hanoi a lot more convenient, is a really good way to improve everyone’s day. 
+Tower of Hanoi is one of the most iconic puzzles in the world, it’s a challenge for everyone, as there is always a better way to solve this problem. It is always fun to pick up the puzzle and try to solve it. 
+The target audience for the game is for adults that are really busy, and need something to amuse them anywhere they are, for a limited amount of time.
